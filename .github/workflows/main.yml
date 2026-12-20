@@ -17,7 +17,8 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.24.0'
-          channel: stable
+                -run: flutter create --project-name polyglot_with_abdou --platforms=android --org com.abdo.multilang .
+                  
       - run: flutter create --platforms=android --org com.abdo.multilang .
       - run: flutter pub get
       - run: flutter build apk --release --no-tree-shake-icons
